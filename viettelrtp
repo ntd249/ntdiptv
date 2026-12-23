@@ -25,58 +25,58 @@ rtp://@239.12.252.50:5000
 #EXTINF:0 tvg-id="vtv10hd" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV10.png",VTV10 HD
 rtp://@239.12.252.21:5000
 #------------------------Thiết Yếu------------------------#
-#EXTINF:0 tvg-id="antvhd" group-title="Kênh TH Thiết yếu" tvg-logo="https://i.imgur.com/eGkFbAh.png",ANTV HD
+#EXTINF:0 tvg-id="antvhd" group-title="Kênh TH Thiết yếu" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ANTV.png",ANTV HD
 rtp://@239.12.252.104:5000
-#EXTINF:0 tvg-id="qpvnhd" group-title="Kênh TH Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png",QPVN HD
+#EXTINF:0 tvg-id="qpvnhd" group-title="Kênh TH Thiết yếu" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/QPVN.png",QPVN HD
 rtp://@239.12.252.7:5000
 #------------------------VTVcab------------------------#
-#EXTINF:0 tvg-id="oninfotv" group-title="VTVcab" tvg-logo="https://i.imgur.com/jp57P0v.png",ON Info TV HD
+#EXTINF:0 tvg-id="oninfotv" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_Info_TV.png",ON Info TV HD
 rtp://@239.12.252.42:5000
-#EXTINF:0 tvg-id="onlife" group-title="VTVcab" tvg-logo="https://i.imgur.com/2xT5HFx.png",ON Life HD
+#EXTINF:0 tvg-id="onlife" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_Life.png",ON Life HD
 rtp://@239.12.252.40:5000
-#EXTINF:0 tvg-id="onmovies" group-title="VTVcab" tvg-logo="https://i.imgur.com/765Y3jw.png",ON Movies HD
+#EXTINF:0 tvg-id="onmovies" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_Movies.png",ON Movies HD
 rtp://@239.12.252.39:5000
-#EXTINF:0 tvg-id="onmusic" group-title="VTVcab" tvg-logo="https://i.imgur.com/45BXPY3.png",ON Music HD
+#EXTINF:0 tvg-id="onmusic" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_Music.png",ON Music HD
 rtp://@239.12.251.195:5000
-#EXTINF:0 tvg-id="ono2tv" group-title="VTVcab" tvg-logo="https://i.imgur.com/nqwVkmM.png",ON O2TV HD
+#EXTINF:0 tvg-id="ono2tv" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_O2TV.png",ON O2TV HD
 rtp://@239.12.251.91:5000
-#EXTINF:0 tvg-id="onphimviet" group-title="VTVcab" tvg-logo="https://i.imgur.com/MPNlpzb.png",ON Phim Việt HD
+#EXTINF:0 tvg-id="onphimviet" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_Phim_Viet.png",ON Phim Việt HD
 rtp://@239.12.252.41:5000
-#EXTINF:0 tvg-id="ontrending" group-title="VTVcab" tvg-logo="https://i.imgur.com/hHYzxmS.png",ON Trending TV HD
+#EXTINF:0 tvg-id="ontrending" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_Trending_TV.png",ON Trending TV HD
 rtp://@239.12.252.43:5000
-#EXTINF:0 tvg-id="onvfamily" group-title="VTVcab" tvg-logo="https://i.imgur.com/R82M53x.png",ON VFamily HD
+#EXTINF:0 tvg-id="onvfamily" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_VFamily.png",ON VFamily HD
 rtp://@239.12.252.49:5000
-#EXTINF:0 tvg-id="onviedramas" group-title="VTVcab" tvg-logo="https://i.imgur.com/n7QICK7.png",ON Vie Dramas HD
+#EXTINF:0 tvg-id="onviedramas" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ON_Vie_Dramas.png",ON Vie Dramas HD
 rtp://@239.12.252.38:5000
 #------------------------HTV------------------------#
-#EXTINF:0 tvg-id="htv1" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/oLm4dbV.png",HTV1 HD
+#EXTINF:0 tvg-id="htv1" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV1.png",HTV1 HD
 rtp://@239.12.251.11:5000
-#EXTINF:0 tvg-id="htv2hd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/f3KlwDX.png",HTV2 Vie Channel HD
+#EXTINF:0 tvg-id="htv2hd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV2_VieChannel.png",HTV2 Vie Channel HD
 rtp://@239.12.252.75:5000
-#EXTINF:0 tvg-id="htv3" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/2iE01Ca.png",HTV3 HD
+#EXTINF:0 tvg-id="htv3" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV3.png",HTV3 HD
 rtp://@239.12.251.13:5000
 #EXTINF:0 tvg-id="htv4" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV4.png",HTV4 HD
 rtp://@239.12.251.18:5000
 #EXTINF:0 tvg-id="htv5" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV5_BChannel.png",HTV5 BChannel HD
 rtp://@239.12.251.61:5000
-#EXTINF:0 tvg-id="htv7hd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/RSlvzAs.png",HTV7 HD
+#EXTINF:0 tvg-id="htv7hd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV7.png",HTV7 HD
 rtp://@239.12.252.13:5000
-#EXTINF:0 tvg-id="htv9hd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/wdS7Cr9.png",HTV9 HD
+#EXTINF:0 tvg-id="htv9hd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV9.png",HTV9 HD
 rtp://@239.12.252.9:5000
-#EXTINF:0 tvg-id="htvthethaohd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/z7NOxJ3.png",HTV Thể Thao HD
+#EXTINF:0 tvg-id="htvthethaohd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTV_TheThao.png",HTV Thể Thao HD
 rtp://@239.12.251.23:5000
-#EXTINF:0 tvg-id="htvcdulichhd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/XxIO0E0.png",HTVC Du Lịch và Cuộc Sống HD
+#EXTINF:0 tvg-id="htvcdulichhd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTVC_DuLich.png",HTVC Du Lịch và Cuộc Sống HD
 rtp://@239.12.252.73:5000
-#EXTINF:0 tvg-id="htvcgiadinhhd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/KxWRNH6.png",HTVC Gia Đình HD
+#EXTINF:0 tvg-id="htvcgiadinhhd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTVC_GiaDinh.png",HTVC Gia Đình HD
 rtp://@239.12.252.72:5000
-#EXTINF:0 tvg-id="htvcphunuhd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/MyyovVe.png",HTVC Phụ Nữ HD
+#EXTINF:0 tvg-id="htvcphunuhd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTVC_PhuNu.png",HTVC Phụ Nữ HD
 rtp://@239.12.252.114:5000
-#EXTINF:0 tvg-id="htvcplushd" group-title="HTV/HTVC" tvg-logo="https://i.imgur.com/SQ9cLJj.png",HTVC+ HD
+#EXTINF:0 tvg-id="htvcplushd" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HTVC_Plus.png",HTVC+ HD
 rtp://@239.12.252.113:5000
 #------------------------SCTV------------------------#.
-#EXTINF:0 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://i.imgur.com/UpBZOaH.png",SCTV2 HD
+#EXTINF:0 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/SCTV2.png",SCTV2 HD
 rtp://@239.12.252.34:5000
-#EXTINF:0 tvg-id="sctv6hd" group-title="SCTV" tvg-logo="https://i.imgur.com/pSIvTkZ.png",SCTV6 HD
+#EXTINF:0 tvg-id="sctv6hd" group-title="SCTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/SCTV6.png",SCTV6 HD
 rtp://@239.12.251.71:5000
 #------------------------Địa phương (HD)------------------------#
 #EXTINF:0 tvg-id="hanoi1" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/H1_HaNoi.png",H1 HD | Hà Nội
@@ -85,15 +85,15 @@ rtp://@239.12.251.223:5000
 rtp://@239.12.252.14:5000
 #EXTINF:0 tvg-id="bacninh" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/BTV_BacNinh.png",BTV HD | Bắc Ninh
 rtp://@239.12.251.12:5000
-#EXTINF:0 tvg-id="quangninh1" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/sGcRJVP.png",QTV1 HD | Quảng Ninh
+#EXTINF:0 tvg-id="quangninh1" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/QTV1_QuangNinh.png",QTV1 HD | Quảng Ninh
 rtp://@239.12.252.71:5000
-#EXTINF:0 tvg-id="quangninh3" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/4hadYbw.png",QTV3 HD | Quảng Ninh
+#EXTINF:0 tvg-id="quangninh3" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/QTV3_QuangNinh.png",QTV3 HD | Quảng Ninh
 rtp://@239.12.252.66:5000
-#EXTINF:0 tvg-id="haiphong" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/StFk4PA.png",THP HD | Hải Phòng
+#EXTINF:0 tvg-id="haiphong" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THP_HaiPhong.png",THP HD | Hải Phòng
 rtp://@239.12.251.66:5000
 #EXTINF:0 tvg-id="haiphong3" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THP3_HaiPhong.png",THP3 HD | Hải Phòng
 rtp://@239.12.251.31:5000
-#EXTINF:0 tvg-id="hue" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/q5MBibm.png",HUETV HD | Huế
+#EXTINF:0 tvg-id="hue" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HueTV_Hue.png",HUETV HD | Huế
 rtp://@239.12.252.5:5000
 #EXTINF:0 tvg-id="danang1" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/DNRT1_DaNang.png",ĐNRT1 HD | Đà Nẵng
 rtp://@239.12.252.93:5000
@@ -109,31 +109,31 @@ rtp://@239.12.252.67:5000
 rtp://@239.12.252.121:5000
 #EXTINF:0 tvg-id="cantho3" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CanTho3.png",Cần Thơ 3 HD
 rtp://@239.12.252.90:5000
-#EXTINF:0 tvg-id="dienbien" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/Rky1N5S.png",ĐTV HD | Điện Biên
+#EXTINF:0 tvg-id="dienbien" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/DTV_DienBien.png",ĐTV HD | Điện Biên
 rtp://@239.12.252.119:5000
-#EXTINF:0 tvg-id="laichau" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/we3GCjr.png",LTV HD | Lai Châu
+#EXTINF:0 tvg-id="laichau" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/LTV_LaiChau.png",LTV HD | Lai Châu
 rtp://@239.12.252.99:5000
-#EXTINF:0 tvg-id="laocai" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/QAVSUBu.png",THLC HD | Lào Cai
+#EXTINF:0 tvg-id="laocai" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THLC_LaoCai.png",THLC HD | Lào Cai
 rtp://@239.12.252.109:5000
-#EXTINF:0 tvg-id="sonla" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/QZT6GIh.png",STV HD | Sơn La
+#EXTINF:0 tvg-id="sonla" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/STV_SonLa.png",STV HD | Sơn La
 rtp://@239.12.251.20:5000
-#EXTINF:0 tvg-id="tuyenquang" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/6RPgRE7.png",TTV HD | Tuyên Quang
+#EXTINF:0 tvg-id="tuyenquang" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TTV_TuyenQuang.png",TTV HD | Tuyên Quang
 rtp://@239.12.252.45:5000
-#EXTINF:0 tvg-id="caobang" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/YCrYT2p.png",CRTV HD | Cao Bằng
+#EXTINF:0 tvg-id="caobang" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CRTV_CaoBang.png",CRTV HD | Cao Bằng
 rtp://@239.12.252.87:5000
 #EXTINF:0 tvg-id="thainguyen" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TN_ThaiNguyen.png",TN HD | Thái Nguyên
 rtp://@239.12.252.105:5000
-#EXTINF:0 tvg-id="langson" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/6FCXyrr.png",LSTV HD | Lạng Sơn
+#EXTINF:0 tvg-id="langson" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/LSTV_LangSon.png",LSTV HD | Lạng Sơn
 rtp://@239.12.251.39:5000
-#EXTINF:0 tvg-id="phutho" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/5OZ2hAB.png",PTV HD | Phú Thọ
+#EXTINF:0 tvg-id="phutho" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/PTV_PhuTho.png",PTV HD | Phú Thọ
 rtp://@239.12.251.46:5000
-#EXTINF:0 tvg-id="hungyen" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/deNnP9h.png",HY HD | Hưng Yên
+#EXTINF:0 tvg-id="hungyen" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HY_HungYen.png",HY HD | Hưng Yên
 rtp://@239.12.251.35:5000
-#EXTINF:0 tvg-id="ninhbinh" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/XuYnZWe.png",NBTV HD | Ninh Bình
+#EXTINF:0 tvg-id="ninhbinh" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/NBTV_NinhBinh.png",NBTV HD | Ninh Bình
 rtp://@239.12.252.102:5000
-#EXTINF:0 tvg-id="thanhhoa" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/NlOwltd.png",TTV HD | Thanh Hóa
+#EXTINF:0 tvg-id="thanhhoa" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TTV_ThanhHoa.png",TTV HD | Thanh Hóa
 rtp://@239.12.252.107:5000
-#EXTINF:0 tvg-id="nghean" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/5HEfwZz.png",NTV HD | Nghệ An
+#EXTINF:0 tvg-id="nghean" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/NaTV_NgheAn.png",NTV HD | Nghệ An
 rtp://@239.12.252.94:5000
 #EXTINF:0 tvg-id="hatinh" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/BHTTV_BaoHaTinhTV.png",BHTTV HD | Hà Tĩnh
 rtp://@239.12.252.88:5000
@@ -143,11 +143,11 @@ rtp://@239.12.251.70:5000
 rtp://@239.12.252.100:5000
 #EXTINF:0 tvg-id="gialai" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/GTV_GiaLai.png",GTV HD | Gia Lai
 rtp://@239.12.252.35:5000
-#EXTINF:0 tvg-id="daklak" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/H2LOZ2A.png",DRT HD | Đắk Lắk
+#EXTINF:0 tvg-id="daklak" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/DRT_DakLak.png",DRT HD | Đắk Lắk
 rtp://@239.12.252.56:5000
-#EXTINF:0 tvg-id="daklak" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/H2LOZ2A.png",DRT HD | Đắk Lắk
+#EXTINF:0 tvg-id="daklak" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/DRT_DakLak.png",DRT HD | Đắk Lắk
 rtp://@239.12.252.84:5000
-#EXTINF:0 tvg-id="khanhhoa" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/kPu3rSN.png",KTV HD | Khánh Hòa
+#EXTINF:0 tvg-id="khanhhoa" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/KTV_KhanhHoa.png",KTV HD | Khánh Hòa
 rtp://@239.12.252.2:5000
 #EXTINF:0 tvg-id="khanhhoa1" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/KTV1_KhanhHoa.png",KTV1 HD | Khánh Hòa
 rtp://@239.12.251.45:5000
@@ -157,13 +157,13 @@ rtp://@239.12.252.110:5000
 rtp://@239.12.252.122:5000
 #EXTINF:0 tvg-id="tayninh1" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TN_TayNinh.png",TN HD | Tây Ninh
 rtp://@239.12.252.86:5000
-#EXTINF:0 tvg-id="dongthap1" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/UfOw13y.png",THĐT1 HD | Đồng Tháp
+#EXTINF:0 tvg-id="dongthap1" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THDT_DongThap.png",THĐT1 HD | Đồng Tháp
 rtp://@239.12.252.97:5000
-#EXTINF:0 tvg-id="dongthap2" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/WXebESa.png",THĐT2 Miền Tây HD | Đồng Tháp
+#EXTINF:0 tvg-id="dongthap2" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THDT2_DongThap.png",THĐT2 Miền Tây HD | Đồng Tháp
 rtp://@239.12.252.91:5000
-#EXTINF:0 tvg-id="vinhlong1hd" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/gvPtTR2.png",THVL1 HD | Vĩnh Long
+#EXTINF:0 tvg-id="vinhlong1hd" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THVL1_VinhLong.png",THVL1 HD | Vĩnh Long
 rtp://@239.12.251.99:5000
-#EXTINF:0 tvg-id="vinhlong2hd" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/wYadDFn.png",THVL2 HD | Vĩnh Long
+#EXTINF:0 tvg-id="vinhlong2hd" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THVL2_VinhLong.png",THVL2 HD | Vĩnh Long
 rtp://@239.12.251.100:5000
 #EXTINF:0 tvg-id="vinhlong5hd" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/THVL5_VinhLong.png",THVL5 HD | Vĩnh Long
 rtp://@239.12.252.70:5000
@@ -171,7 +171,7 @@ rtp://@239.12.252.70:5000
 rtp://@239.12.252.68:5000
 #EXTINF:0 tvg-id="angiang2" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ATV2_AnGiang.png",ATV2 HD | An Giang
 rtp://@239.12.251.7:5000
-#EXTINF:0 tvg-id="camau" group-title="Địa phương (HD)" tvg-logo="https://i.imgur.com/cYqXh3i.png",CTV HD | Cà Mau
+#EXTINF:0 tvg-id="camau" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CTV_CaMau.png",CTV HD | Cà Mau
 rtp://@239.12.251.19:5000
 #EXTINF:0 tvg-id="lamdong1" group-title="Địa phương (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/LTV1_LamDong.png",LTV1 HD | Lâm Đồng
 rtp://@239.12.252.118:5000
@@ -191,62 +191,62 @@ rtp://@239.12.251.33:5000
 #EXTINF:0 tvg-id="voh677" group-title="Phát Thanh" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VOH87.7MHz.png",VOH 87.7 MHz
 rtp://@239.12.251.36:5000
 #------------------------Quốc Tế------------------------#
-#EXTINF:0 tvg-id="abcaustralia" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/UI80qhw.png",ABC Australia HD
+#EXTINF:0 tvg-id="abcaustralia" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ABC_Australia.png",ABC Australia HD
 rtp://@239.12.252.78:5000
-#EXTINF:0 tvg-id="arirang" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/DZNTBjC.png",Arirang HD
+#EXTINF:0 tvg-id="arirang" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Arirang.png",Arirang HD
 rtp://@239.12.252.89:5000
-#EXTINF:0 tvg-id="cna" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/RIQE8kA.png",CNA HD
+#EXTINF:0 tvg-id="cna" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CNA.png",CNA HD
 rtp://@239.12.252.81:5000
-#EXTINF:0 tvg-id="cnn" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/RCd9AM9.png",CNN HD
+#EXTINF:0 tvg-id="cnn" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CNN.png",CNN HD
 rtp://@239.12.251.236:5000
 #EXTINF:0 tvg-id="cnbc" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CNBC.png",CNBC HD
 rtp://@239.12.252.55:5000
-#EXTINF:0 tvg-id="discoveryhd" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/2JR5vSZ.png",Discovery Channel HD
+#EXTINF:0 tvg-id="discoveryhd" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Discovery_Channel.png",Discovery Channel HD
 rtp://@239.12.251.237:5000
-#EXTINF:0 tvg-id="dw" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/Ppi36a4.png",DW HD
+#EXTINF:0 tvg-id="dw" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/DW_English.png",DW HD
 rtp://@239.12.252.80:5000
-#EXTINF:0 tvg-id="france24eng" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/YF2zMTz.png",France 24 (English) HD
+#EXTINF:0 tvg-id="france24eng" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/France24_English.png",France 24 (English) HD
 rtp://@239.12.252.83:5000
-#EXTINF:0 tvg-id="" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/.png",HGTV HD
+#EXTINF:0 tvg-id="" group-title="Quốc Tế (HD)" tvg-logo="",HGTV HD
 rtp://@239.12.252.54:5000
-#EXTINF:0 tvg-id="kbsworld" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/vylHBC8.png",KBS World HD
+#EXTINF:0 tvg-id="kbsworld" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/KBS_World.png",KBS World HD
 rtp://@239.12.252.116:5000
-#EXTINF:0 tvg-id="nhkworld" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/Et3vExm.png",NHK World Japan HD
+#EXTINF:0 tvg-id="nhkworld" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/NHK_World_Japan.png",NHK World Japan HD
 rtp://@239.12.252.48:5000
 #EXTINF:0 tvg-id="tv5monde" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/TV5_Monde_Asie.png",TV5 Monde Asie HD
 rtp://@239.12.252.85:5000
-#EXTINF:0 tvg-id="warnertvhd" group-title="Quốc Tế (HD)" tvg-logo="https://i.imgur.com/B9AVT2i.png",WBTV HD
+#EXTINF:0 tvg-id="warnertvhd" group-title="Quốc Tế (HD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Warner_TV.png",WBTV HD
 rtp://@239.12.251.235:5000
-#EXTINF:0 tvg-id="france24eng" group-title="Quốc Tế (SD)" tvg-logo="https://i.imgur.com/YF2zMTz.png",France 24 (English)
+#EXTINF:0 tvg-id="france24eng" group-title="Quốc Tế (SD)" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/France24_English.png",France 24 (English)
 rtp://@239.12.251.232:5000
 #------------------------Other------------------------#
-#EXTINF:0 tvg-id="hitv" group-title="Other" tvg-logo="https://i.imgur.com/78fQx65.png",HiTV HD
+#EXTINF:0 tvg-id="hitv" group-title="Other" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/HiTV.png",HiTV HD
 rtp://@239.12.252.11:5000
 #------------------------Viettel Service------------------------#
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",MOSAIC
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",MOSAIC
 rtp://@239.12.251.151:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",TV360+10
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",TV360+10
 rtp://@239.12.252.6:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",TV360+11
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",TV360+11
 rtp://@239.12.252.8:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",TV360+16
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",TV360+16
 rtp://@239.12.251.4:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",TV360 Social Stream
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",TV360 Social Stream
 rtp://@239.12.252.10:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",Hướng Dẫn Dịch Vụ Viettel
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",Hướng Dẫn Dịch Vụ Viettel
 rtp://@239.12.252.126:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",Hướng Dẫn Dịch Vụ Viettel
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",Hướng Dẫn Dịch Vụ Viettel
 rtp://@239.12.251.150:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",Hướng Dẫn Dịch Vụ Viettel
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",Hướng Dẫn Dịch Vụ Viettel
 rtp://@239.12.252.36:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",Hướng Dẫn Dịch Vụ Viettel
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",Hướng Dẫn Dịch Vụ Viettel
 rtp://@239.12.251.183:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",Hướng Dẫn Dịch Vụ Viettel
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",Hướng Dẫn Dịch Vụ Viettel
 rtp://@239.12.252.58:5000
-#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://i.imgur.com/PDFu7es.png",Hướng Dẫn Dịch Vụ Viettel
+#EXTINF:0 tvg-id="" group-title="Viettel Service" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/Viettel_TV.png",Hướng Dẫn Dịch Vụ Viettel
 rtp://@239.12.251.79:5000
 #------------------------Mua sắm------------------------#
-#EXTINF:0 tvg-id="" group-title="Mua Sắm" tvg-logo="https://i.imgur.com/g6it2z6.png",BTV6
+#EXTINF:0 tvg-id="" group-title="Mua Sắm" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/BTV6_ON_Home_Shopping.png",BTV6
 rtp://@239.12.251.24:5000
 #EXTINF:0,(Testcard)
 rtp://@239.12.251.94:5000
